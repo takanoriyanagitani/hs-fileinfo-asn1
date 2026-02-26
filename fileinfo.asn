@@ -1,0 +1,12 @@
+FileInfoModule DEFINITIONS ::= BEGIN
+
+    UnixTime ::= INTEGER
+    
+    FileInfo ::= SEQUENCE {
+        name     UTF8String,
+        fullPath UTF8String,
+        size     INTEGER,
+        modTime  UnixTime
+    }
+
+END
